@@ -1,0 +1,119 @@
+{%- comment -%}
+  Trust Badges — Dawn-compatible section
+  --------------------------------------
+  Row of trust badges (COD, free shipping, easy returns, secure payments)
+  for product pages and cart. Each badge is a block: pick an icon, edit the
+  title/subtitle in the theme editor. Icons are inline SVG — no image files,
+  no app needed, zero impact on page speed.
+
+  Install: Online Store → Themes → Edit code → Sections → Add a new section
+  named "trust-badges", paste this file, then add it under the buy buttons
+  on the product template.
+{%- endcomment -%}
+
+<div class="trust-badges page-width" data-trust-badges="{{ section.id }}">
+  {%- for block in section.blocks -%}
+    <div class="trust-badge" {{ block.shopify_attributes }}>
+      <span class="trust-badge__icon" aria-hidden="true">
+        {%- case block.settings.icon -%}
+          {%- when 'cod' -%}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+          {%- when 'shipping' -%}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+          {%- when 'returns' -%}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 9a8 8 0 1 1-1 6"/><path d="M3 4v5h5"/></svg>
+          {%- when 'secure' -%}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          {%- when 'quality' -%}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="10" r="6"/><path d="M8.5 15L7 22l5-2.6L17 22l-1.5-7"/><path d="M9.5 10l2 2 3.5-3.5"/></svg>
+          {%- when 'support' -%}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2.5" y="13" width="4" height="6" rx="2"/><rect x="17.5" y="13" width="4" height="6" rx="2"/><path d="M19.5 19a4 4 0 0 1-4 3h-2"/></svg>
+        {%- endcase -%}
+      </span>
+      <span class="trust-badge__text">
+        <strong>{{ block.settings.title }}</strong>
+        {%- if block.settings.subtitle != blank -%}
+          <small>{{ block.settings.subtitle }}</small>
+        {%- endif -%}
+      </span>
+    </div>
+  {%- endfor -%}
+</div>
+
+<style>
+  .trust-badges {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px; padding: 18px 20px;
+  }
+  .trust-badge {
+    display: flex; align-items: center; gap: 11px;
+    border: 1px solid rgba(0,0,0,.09); border-radius: 12px; padding: 12px 14px;
+    background: rgba(255,255,255,.6);
+  }
+  .trust-badge__icon svg { width: 27px; height: 27px; color: {{ section.settings.icon_color }}; }
+  .trust-badge__text { display: flex; flex-direction: column; line-height: 1.3; }
+  .trust-badge__text strong { font-size: .9rem; }
+  .trust-badge__text small { font-size: .78rem; opacity: .7; }
+</style>
+
+{% schema %}
+{
+  "name": "Trust badges",
+  "tag": "section",
+  "class": "section-trust-badges",
+  "settings": [
+    {
+      "type": "color",
+      "id": "icon_color",
+      "label": "Icon color",
+      "default": "#c49a5c"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "badge",
+      "name": "Badge",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "cod", "label": "Cash on Delivery" },
+            { "value": "shipping", "label": "Free shipping" },
+            { "value": "returns", "label": "Easy returns" },
+            { "value": "secure", "label": "Secure payments" },
+            { "value": "quality", "label": "Quality assured" },
+            { "value": "support", "label": "Customer support" }
+          ],
+          "default": "cod"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "COD Available"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Pay at your door"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 6,
+  "presets": [
+    {
+      "name": "Trust badges",
+      "blocks": [
+        { "type": "badge", "settings": { "icon": "cod", "title": "COD Available", "subtitle": "Pay at your door" } },
+        { "type": "badge", "settings": { "icon": "shipping", "title": "Free Shipping", "subtitle": "On orders over ₹499" } },
+        { "type": "badge", "settings": { "icon": "returns", "title": "15-Day Returns", "subtitle": "No questions asked" } },
+        { "type": "badge", "settings": { "icon": "secure", "title": "Secure Payments", "subtitle": "UPI, cards & netbanking" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
