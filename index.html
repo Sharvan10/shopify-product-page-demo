@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELLE — Vitamin C Brightening Serum | Demo Store</title>
+<meta name="description" content="Demo Shopify-style product page: premium skincare D2C storefront with working cart drawer, variants, bundle offer and trust badges. Built by Sharvan Kumar.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%231c2b24'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23d9b98a' font-family='Georgia'>A</text></svg>">
+</head>
+<body>
+
+<!-- Announcement bar -->
+<div class="announcement">
+  <span>FESTIVE SALE — Flat 40% OFF + Free Shipping over ₹499</span>
+  <span class="announcement__dot">•</span>
+  <span>COD Available</span>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <button class="header__icon header__menu" aria-label="Menu">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
+  </button>
+  <nav class="header__nav">
+    <a href="#product">Shop</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#ingredients">Ingredients</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="header__logo" href="#">AURELLE</a>
+  <div class="header__actions">
+    <button class="header__icon" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </button>
+    <button class="header__icon" aria-label="Account">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+    </button>
+    <button class="header__icon header__cart" id="cart-open" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 12.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+      <span class="cart-count" id="cart-count" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="product">
+  <!-- Breadcrumb -->
+  <div class="breadcrumb container">Home / Serums / <span>Vitamin C Brightening Serum</span></div>
+
+  <!-- Product -->
+  <section class="product container">
+    <!-- Gallery -->
+    <div class="gallery">
+      <div class="gallery__main" id="gallery-main">
+        <span class="badge-off">40% OFF</span>
+        <span class="badge-best">BESTSELLER</span>
+        <!-- Product visual: pure SVG, no external images -->
+        <svg class="product-art" viewBox="0 0 420 520" role="img" aria-label="Aurelle Vitamin C Brightening Serum bottle">
+          <defs>
+            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#f6c97b"/><stop offset=".35" stop-color="#eda83e"/>
+              <stop offset=".65" stop-color="#e08a1e"/><stop offset="1" stop-color="#b96a10"/>
+            </linearGradient>
+            <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#2c4238"/><stop offset=".5" stop-color="#1c2b24"/><stop offset="1" stop-color="#101b15"/>
+            </linearGradient>
+            <radialGradient id="glow" cx=".5" cy=".45" r=".55">
+              <stop offset="0" stop-color="#fbe3b8" stop-opacity=".9"/><stop offset="1" stop-color="#fbe3b8" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="210" cy="255" r="195" fill="url(#glow)"/>
+          <circle cx="210" cy="255" r="150" fill="none" stroke="#d9b98a" stroke-width="1.4" stroke-dasharray="3 7"/>
+          <!-- dropper cap -->
+          <rect x="188" y="52" width="44" height="26" rx="12" fill="url(#cap)"/>
+          <rect x="176" y="76" width="68" height="72" rx="8" fill="url(#cap)"/>
+          <rect x="176" y="92" width="68" height="5" fill="#d9b98a" opacity=".85"/>
+          <rect x="176" y="104" width="68" height="5" fill="#d9b98a" opacity=".5"/>
+          <!-- neck + bottle -->
+          <rect x="192" y="148" width="36" height="20" fill="#c97a16"/>
+          <path d="M140 196c0-18 22-28 70-28s70 10 70 28v238a26 26 0 0 1-26 26H166a26 26 0 0 1-26-26z" fill="url(#glass)"/>
+          <rect x="156" y="196" width="16" height="238" rx="8" fill="#fff" opacity=".28"/>
+          <!-- label -->
+          <rect x="158" y="246" width="104" height="150" rx="4" fill="#fdf8ef"/>
+          <rect x="158" y="246" width="104" height="150" rx="4" fill="none" stroke="#d9b98a"/>
+          <text x="210" y="282" text-anchor="middle" font-family="Georgia,serif" font-size="17" letter-spacing="3" fill="#1c2b24">AURELLE</text>
+          <line x1="184" y1="294" x2="236" y2="294" stroke="#d9b98a" stroke-width="1.4"/>
+          <text x="210" y="316" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3a3a32">Vitamin C</text>
+          <text x="210" y="333" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#3a3a32">Brightening Serum</text>
+          <text x="210" y="358" text-anchor="middle" font-size="9.5" letter-spacing="1.6" fill="#8a7a55">15% VITAMIN C</text>
+          <text x="210" y="382" text-anchor="middle" font-size="10" fill="#8a7a55" id="label-size">30 ml</text>
+          <!-- citrus accents -->
+          <g transform="translate(96 408)">
+            <circle r="34" fill="#f59b23"/><circle r="27" fill="#ffd98f"/>
+            <path d="M0-27v54M-23-14l46 28M23-14L-23 14" stroke="#f59b23" stroke-width="3"/>
+            <path d="M4-34c8-12 24-14 32-8-4 10-18 16-32 8z" fill="#3e6b4f"/>
+          </g>
+          <g transform="translate(330 428)">
+            <circle r="24" fill="#f7b733"/><circle r="18" fill="#ffe3a3"/>
+            <path d="M0-18v36M-15-9l30 18M15-9L-15 9" stroke="#f7b733" stroke-width="2.4"/>
+          </g>
+          <ellipse cx="210" cy="472" rx="105" ry="12" fill="#1c2b24" opacity=".12"/>
+        </svg>
+      </div>
+      <div class="gallery__thumbs" role="tablist" aria-label="Product views">
+        <button class="thumb is-active" data-view="0" aria-label="Front view"><span class="thumb__art thumb__art--front"></span></button>
+        <button class="thumb" data-view="1" aria-label="Texture view"><span class="thumb__art thumb__art--texture"></span></button>
+        <button class="thumb" data-view="2" aria-label="Ingredients view"><span class="thumb__art thumb__art--ing"></span></button>
+        <button class="thumb" data-view="3" aria-label="Routine view"><span class="thumb__art thumb__art--routine"></span></button>
+      </div>
+      <p class="gallery__caption" id="gallery-caption">Front — 15% Vitamin C, dermatologist tested</p>
+    </div>
+
+    <!-- Info -->
+    <div class="info">
+      <p class="info__eyebrow">AURELLE SKIN SCIENCE</p>
+      <h1>Vitamin C Brightening Serum</h1>
+      <div class="rating-row">
+        <span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span>
+        <strong>4.8</strong>
+        <a href="#reviews">2,314 reviews</a>
+        <span class="dot">•</span>
+        <span>50,000+ bottles sold</span>
+      </div>
+      <p class="info__desc">A lightweight daily serum with 15% stabilised Vitamin C, Hyaluronic Acid and Kakadu Plum that visibly fades dark spots and restores glow in 4 weeks — without irritation.</p>
+
+      <div class="price-row">
+        <span class="price" id="price">₹599</span>
+        <span class="price-compare" id="price-compare">₹999</span>
+        <span class="price-off" id="price-off">40% OFF</span>
+      </div>
+      <p class="tax-note">MRP inclusive of all taxes · <span id="per-ml">₹20/ml</span></p>
+
+      <!-- Variants -->
+      <fieldset class="variants">
+        <legend>Size: <strong id="variant-name">30 ml — 1 month supply</strong></legend>
+        <div class="variant-options" id="variant-options">
+          <button type="button" class="variant is-active" data-variant="30ml">30 ml<span>₹599</span></button>
+          <button type="button" class="variant" data-variant="50ml">50 ml<span>₹899 · Save more</span></button>
+          <button type="button" class="variant" data-variant="pack3">Pack of 3<span>₹1,198 · Buy 2 Get 1</span></button>
+        </div>
+      </fieldset>
+
+      <!-- Bundle offer -->
+      <div class="bundle" id="bundle">
+        <div class="bundle__tag">LIMITED OFFER</div>
+        <div class="bundle__body">
+          <strong>Buy 2 Get 1 FREE</strong>
+          <p>Add the Pack of 3 and pay for 2 — you save <strong>₹599</strong>. Extra glow, zero extra cost.</p>
+        </div>
+        <button type="button" class="bundle__btn" id="bundle-btn">Add Pack of 3</button>
+      </div>
+
+      <!-- Qty + ATC -->
+      <div class="buy-row">
+        <div class="qty" aria-label="Quantity">
+          <button type="button" id="qty-minus" aria-label="Decrease quantity">−</button>
+          <span id="qty-value">1</span>
+          <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+        </div>
+        <button type="button" class="btn btn--primary" id="add-to-cart">Add to Cart — <span id="atc-price">₹599</span></button>
+      </div>
+      <button type="button" class="btn btn--dark" id="buy-now">Buy It Now</button>
+      <a class="btn btn--whatsapp" id="whatsapp-order" href="https://wa.me/919876543210?text=Hi%20AURELLE!%20I%20want%20to%20order%20the%20Vitamin%20C%20Brightening%20Serum%20(30%20ml)%20for%20%E2%82%B9599." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+        Order on WhatsApp
+      </a>
+
+      <!-- Trust badges -->
+      <ul class="trust">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+          <div><strong>COD Available</strong><span>Pay at your door</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+          <div><strong>Free Shipping</strong><span>On orders over ₹499</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 9a8 8 0 1 1-1 6"/><path d="M3 4v5h5"/></svg>
+          <div><strong>15-Day Returns</strong><span>No questions asked</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div><strong>Dermat Tested</strong><span>Safe for all skin types</span></div>
+        </li>
+      </ul>
+
+      <div class="delivery-check">
+        <label for="pincode">Check delivery date</label>
+        <div class="delivery-check__row">
+          <input id="pincode" inputmode="numeric" maxlength="6" placeholder="Enter pincode">
+          <button type="button" id="pincode-btn">Check</button>
+        </div>
+        <p id="pincode-result" class="delivery-check__result" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section container" id="benefits">
+    <p class="section__eyebrow">WHY IT WORKS</p>
+    <h2>Visible glow, backed by science</h2>
+    <div class="benefits">
+      <article>
+        <span class="benefit__num">92%</span>
+        <h3>Brighter skin</h3>
+        <p>Saw visibly brighter, more even-toned skin in 4 weeks of daily use.</p>
+      </article>
+      <article>
+        <span class="benefit__num">87%</span>
+        <h3>Fewer dark spots</h3>
+        <p>Reported reduced pigmentation and post-acne marks.</p>
+      </article>
+      <article>
+        <span class="benefit__num">96%</span>
+        <h3>Zero irritation</h3>
+        <p>Stabilised Vitamin C at skin-friendly pH 5.5 — no stinging, no purging.</p>
+      </article>
+      <article>
+        <span class="benefit__num">3×</span>
+        <h3>More hydration</h3>
+        <p>Hyaluronic Acid pulls moisture deep into skin for a plump finish.</p>
+      </article>
+    </div>
+    <p class="fineprint">Independent consumer perception study, 214 participants, 28 days.</p>
+  </section>
+
+  <!-- How to use -->
+  <section class="section section--tint">
+    <div class="container">
+      <p class="section__eyebrow">THE RITUAL</p>
+      <h2>How to use</h2>
+      <ol class="steps">
+        <li><span>1</span><div><h3>Cleanse</h3><p>Wash face and pat dry. Serum works best on clean, slightly damp skin.</p></div></li>
+        <li><span>2</span><div><h3>Apply 3–4 drops</h3><p>Press gently over face and neck. Avoid the eye area.</p></div></li>
+        <li><span>3</span><div><h3>Moisturise + SPF</h3><p>Follow with moisturiser. In the morning, always finish with sunscreen.</p></div></li>
+      </ol>
+      <p class="fineprint">Use twice daily — morning and night — for best results in 4 weeks.</p>
+    </div>
+  </section>
+
+  <!-- Ingredients -->
+  <section class="section container" id="ingredients">
+    <p class="section__eyebrow">INSIDE THE BOTTLE</p>
+    <h2>Key ingredients</h2>
+    <div class="ingredients">
+      <article><h3>15% Vitamin C</h3><p class="ing__tag">3-O-Ethyl Ascorbic Acid</p><p>Stabilised, non-irritating form that fades spots and boosts collagen.</p></article>
+      <article><h3>Hyaluronic Acid</h3><p class="ing__tag">Multi-weight HA</p><p>Hydrates at three skin depths for lasting plumpness.</p></article>
+      <article><h3>Kakadu Plum</h3><p class="ing__tag">Natural antioxidant</p><p>World's richest natural Vitamin C source; fights pollution damage.</p></article>
+      <article><h3>Vitamin E + Ferulic</h3><p class="ing__tag">Stabiliser duo</p><p>Doubles Vitamin C efficacy and keeps the formula fresh to the last drop.</p></article>
+    </div>
+    <p class="fineprint">Free from parabens, mineral oil, synthetic dyes and added fragrance. Vegan &amp; cruelty-free.</p>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section section--tint" id="reviews">
+    <div class="container">
+      <p class="section__eyebrow">REAL RESULTS</p>
+      <h2>Loved by 50,000+ customers</h2>
+      <div class="reviews">
+        <article>
+          <span class="stars">★★★★★</span>
+          <p>"My post-acne marks faded in 3 weeks. I have tried serums thrice the price — this one actually works and never stings."</p>
+          <footer><strong>Priya Sharma</strong><span>Delhi · Verified Buyer</span></footer>
+        </article>
+        <article>
+          <span class="stars">★★★★★</span>
+          <p>"Ordered the Pack of 3 on COD, delivered in 2 days. Skin looks brighter in photos already. Already gifted one to my sister."</p>
+          <footer><strong>Ananya Verma</strong><span>Mumbai · Verified Buyer</span></footer>
+        </article>
+        <article>
+          <span class="stars">★★★★★</span>
+          <p>"Sensitive skin here — most Vitamin C serums burn. This one feels like water and my tan lines are almost gone."</p>
+          <footer><strong>Kavita Singh</strong><span>Lucknow · Verified Buyer</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section container" id="faq">
+    <p class="section__eyebrow">QUESTIONS</p>
+    <h2>Frequently asked questions</h2>
+    <div class="faq" id="faq-list">
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Is it suitable for sensitive skin?<span>+</span></button>
+        <div class="faq__a"><p>Yes. We use stabilised 3-O-Ethyl Ascorbic Acid at pH 5.5, dermatologist tested on sensitive skin. Start once daily for the first week, then move to twice daily.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">How long until I see results?<span>+</span></button>
+        <div class="faq__a"><p>Most customers see brighter skin in 2 weeks and visible spot reduction in 4 weeks with twice-daily use. One 30 ml bottle lasts about a month.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Is Cash on Delivery available?<span>+</span></button>
+        <div class="faq__a"><p>Yes, COD is available across India at no extra charge. Prepaid orders get priority dispatch within 24 hours.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">What is your return policy?<span>+</span></button>
+        <div class="faq__a"><p>15-day easy returns, no questions asked — even on opened bottles. Refund is processed within 5–7 business days of pickup.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Can I use it with retinol or niacinamide?<span>+</span></button>
+        <div class="faq__a"><p>Niacinamide pairs well in the same routine. Use retinol at night and Vitamin C in the morning to avoid layering strong actives together.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Your glow-up starts today</h2>
+      <p>Flat 40% OFF ends soon · COD available · Free shipping over ₹499</p>
+      <button type="button" class="btn btn--gold" id="cta-add">Add to Cart — ₹599</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <p class="footer__logo">AURELLE</p>
+      <p>Science-backed skincare, made in India.</p>
+    </div>
+    <div><h4>Shop</h4><a href="#product">Serums</a><a href="#benefits">Benefits</a><a href="#reviews">Reviews</a></div>
+    <div><h4>Help</h4><a href="#faq">FAQ</a><a href="#faq">Shipping &amp; Returns</a><a href="#faq">Track Order</a></div>
+    <div><h4>Company</h4><a href="#ingredients">Ingredients</a><a href="#benefits">Our Science</a><a href="#faq">Contact</a></div>
+  </div>
+  <p class="footer__note container">Demo storefront built by Sharvan Kumar to showcase Shopify product-page development. AURELLE is a fictional brand; no real orders are processed here.</p>
+</footer>
+
+<!-- Sticky add-to-cart bar -->
+<div class="sticky-bar" id="sticky-bar" hidden>
+  <div class="sticky-bar__info">
+    <strong>Vitamin C Brightening Serum</strong>
+    <span><span id="sticky-price">₹599</span> <s id="sticky-compare">₹999</s> · <span id="sticky-variant">30 ml</span></span>
+  </div>
+  <button type="button" class="btn btn--primary" id="sticky-add">Add to Cart</button>
+</div>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+  <header class="drawer__head">
+    <h2>Your Cart <span id="drawer-count"></span></h2>
+    <button class="header__icon" id="cart-close" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </header>
+
+  <div class="ship-progress">
+    <p id="ship-msg">Add ₹499 for FREE shipping</p>
+    <div class="ship-progress__track"><div class="ship-progress__fill" id="ship-fill"></div></div>
+  </div>
+
+  <div class="drawer__items" id="drawer-items"></div>
+  <p class="drawer__empty" id="drawer-empty">Your cart is empty.<br><span>Add the serum and start your glow-up.</span></p>
+
+  <footer class="drawer__foot" id="drawer-foot" hidden>
+    <div class="drawer__row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+    <div class="drawer__row drawer__row--muted"><span>You save</span><span id="cart-savings">₹0</span></div>
+    <div class="drawer__row drawer__row--muted"><span>Shipping</span><span id="cart-shipping">—</span></div>
+    <button type="button" class="btn btn--dark btn--block" id="checkout-btn">Checkout Securely</button>
+    <p class="drawer__note">COD available · UPI, cards &amp; netbanking accepted</p>
+  </footer>
+</aside>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
