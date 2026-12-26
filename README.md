@@ -4,7 +4,7 @@ A conversion-focused Shopify-style product page for a premium skincare D2C brand
 
 > **Honest note:** AURELLE is a fictional brand and this is a **demo project**, not a live client store. No real orders are processed. It was built to demonstrate exactly the kind of product page I build for Shopify clients.
 
-**Live demo:** https://sharvan10.github.io/shopify-demo/ *(enable GitHub Pages on this repo to activate)*
+**Live demo:** https://sharvan10.github.io/shopify-product-page-demo/
 
 ---
 
